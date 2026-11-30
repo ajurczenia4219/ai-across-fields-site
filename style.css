@@ -40,3 +40,7 @@ details.field summary:hover{background:var(--bg)}
 details.field[open] summary{border-bottom:1px solid var(--line)}
 .field-body{padding:18px 20px 6px}
 .field-body .chart{margin-top:8px}
+
+.field-body ul{margin:0 0 14px;padding-left:22px}
+.field-body li{margin:0 0 8px}
+.field-body ul ul{margin:8px 0 0}
