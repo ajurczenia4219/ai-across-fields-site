@@ -76,3 +76,7 @@ details.field[open] summary{background:linear-gradient(90deg,var(--tint),#fff);b
 .stat-risk .num{color:#c2571a}
 @media(max-width:700px){.grid{grid-template-columns:1fr}.site-header{padding:10px 16px}.hero{padding:44px 24px}.field-body{padding:18px 18px 6px}.stat{flex-direction:column;align-items:flex-start;gap:8px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 20px}
+.stats-row .stat{flex-direction:column;align-items:flex-start;gap:8px;margin:0;padding:22px}
+.stats-row .stat .num{font-size:2.3rem}
+@media(max-width:800px){.stats-row{grid-template-columns:1fr}}
