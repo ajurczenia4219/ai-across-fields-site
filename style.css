@@ -83,3 +83,9 @@ details.field[open] summary{background:linear-gradient(90deg,var(--tint),#fff);b
 .legend{margin:0 0 4px;font-size:.95rem;color:var(--muted)}
 .legend .sw{display:inline-block;width:14px;height:14px;border-radius:3px;margin:0 6px 0 14px;vertical-align:-2px}
 .legend .sw:first-child{margin-left:0}
+.brief-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:14px 0 18px;align-items:start}
+.brief{margin:0}
+.brief a{display:block}
+.brief img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 24px -16px rgba(15,26,48,.5)}
+.brief figcaption{margin-top:8px;font-size:.92rem;font-weight:600;color:var(--accent);text-align:center}
+@media(max-width:800px){.brief-grid{grid-template-columns:1fr}}
