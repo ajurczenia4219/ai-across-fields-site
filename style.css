@@ -89,3 +89,6 @@ details.field[open] summary{background:linear-gradient(90deg,var(--tint),#fff);b
 .brief img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 24px -16px rgba(15,26,48,.5)}
 .brief figcaption{margin-top:8px;font-size:.92rem;font-weight:600;color:var(--accent);text-align:center}
 @media(max-width:800px){.brief-grid{grid-template-columns:1fr}}
+.interview-credit{margin:0 0 6px;font-size:.92rem;color:var(--muted);font-style:italic}
+.qa-q{margin:18px 0 6px;font-size:1.05rem;color:var(--accent)}
+.qa{margin:0 0 10px;padding:12px 18px;border-left:4px solid var(--accent);background:var(--tint);border-radius:0 10px 10px 0;line-height:1.55}
